@@ -28,15 +28,31 @@ int divisao (int x,int y) {
     return x / y;
 }
 
-char realizarOperacao (char operador) {
-    if (operador === "+") {
-        return soma()
+int realizarOperacao (char operador,int x,int y) {
+    switch(operador) {
+        case '+':
+            return soma(x,y);
+        case '-':
+            return subtracao(x,y);
+        case '*':
+            return multiplicacao(x,y);
+        case '/':
+            return divisao(x,y);
+        default:
+            return false;
     }
 }   
 
 int main() {
     char operacao;
-    cout << "Digite a operação +,-,/,*";
-    cin >> operacao;
+    int numero1,numero2;
 
+    cout << "Digite a operação +,-,/,* ";
+    cin >> operacao;
+    cout << "Digite o número: ";
+    cin >> numero1;
+    cout << "Digite outro número: ";
+    cin >> numero2;
+
+    cout << "A resultado da operação de " << numero1 << " e numero " << numero2 << " é " << realizarOperacao(operacao,numero1,numero2) << endl;
 }
