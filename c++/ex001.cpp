@@ -14,7 +14,7 @@ decremento -- "O contrário de decremento"
 #include <iostream>
 
 using namespace std;
-
+//Aqui criou funções que retornam um inteiro, recebem como parametro x,y e realizam a operação.
 int soma (int x, int y) {
     return x + y;
 }
@@ -28,6 +28,7 @@ int divisao (int x,int y) {
     return x / y;
 }
 
+//Nessa função eu recebo o operador e os numeros a serem realizados a conta, utilizei o switch que retorna a função com operador relacionado
 int realizarOperacao (char operador,int x,int y) {
     switch(operador) {
         case '+':
@@ -44,7 +45,7 @@ int realizarOperacao (char operador,int x,int y) {
 }   
 
 int main() {
-    char operacao;
+    char operacao; //Como é apenas uma string operador utilizei char
     int numero1,numero2;
 
     cout << "Digite a operação +,-,/,* ";
